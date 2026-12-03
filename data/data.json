@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:52:20.025Z",
+  "generatedAt": "2026-12-03T00:03:32.794Z",
   "meta": {
     "org": "abraxas-labs",
     "pipelineVersion": "0.1.0",
@@ -11,7 +11,7 @@
       "scanner": "osv",
       "mode": "direct",
       "coverageNote": "Direct public third-party deps (NuGet props resolved when possible). No transitive scan — that needs their private registry.",
-      "scannedAt": "2026-12-01T18:52:20.025Z"
+      "scannedAt": "2026-12-03T00:03:32.794Z"
     },
     "coverage": {
       "repos": 34,
@@ -605,7 +605,7 @@
       "type": "docs",
       "language": "PowerShell",
       "description": "📚 Includes all superordinate documentation for VOTING Stimmunterlagen Offline Client (e.g. architecture documentation, finding list, etc.) ",
-      "lastPush": "2026-12-01T10:56:51Z",
+      "lastPush": "2026-12-01T23:21:44Z",
       "stars": 2,
       "forks": 0,
       "url": "https://github.com/abraxas-labs/voting-stimmunterlagen-offline-client-docs",
