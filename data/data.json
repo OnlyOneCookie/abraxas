@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:16:13.562Z",
+  "generatedAt": "2026-12-12T02:15:33.404Z",
   "meta": {
     "org": "abraxas-labs",
     "pipelineVersion": "0.1.0",
@@ -12,7 +12,7 @@
       "scanner": "osv",
       "mode": "direct",
       "coverageNote": "Direct public third-party deps (NuGet props resolved when possible). No transitive scan — that needs their private registry.",
-      "scannedAt": "2026-12-11T02:16:13.562Z"
+      "scannedAt": "2026-12-12T02:15:33.404Z"
     },
     "coverage": {
       "repos": 34,
